@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101115">
+<title>Michael Karabela | Demo Reel</title>
+<meta name="description" content="Michael Karabela’s demo reel. Coming soon.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--red:#ff3b50;--light:#f8f8f6}
+body,h1,p{margin:0}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--light);background:#0d0e11}
+main{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:clamp(2.2rem,6vmin,6rem) 0;background:radial-gradient(ellipse 82% 92% at 48% 43%,#1d2027 0%,#111216 57%,#090a0c 100%)}
+main:before{content:'';position:absolute;inset:0;z-index:-1;background-image:url('grain.svg');opacity:.065;pointer-events:none}
+.guides{position:absolute;inset:clamp(1.1rem,4.5vmin,4rem);color:#888d98;pointer-events:none;--length:clamp(16px,3.6vmin,38px);--line:linear-gradient(currentColor,currentColor);
+ background:var(--line) top left,var(--line) top right,var(--line) bottom left,var(--line) bottom right,var(--line) top left,var(--line) top right,var(--line) bottom left,var(--line) bottom right;
+ background-repeat:no-repeat;background-size:var(--length) 1.5px,var(--length) 1.5px,var(--length) 1.5px,var(--length) 1.5px,1.5px var(--length),1.5px var(--length),1.5px var(--length),1.5px var(--length)}
+.titlecard{width:min(77vw,65rem);text-align:center}
+.kicker{color:#ff5364;font-size:clamp(.9rem,1.5vw,1.14rem);font-weight:700;letter-spacing:.27em;padding-left:.27em;display:flex;justify-content:center;align-items:center;gap:1.15em}
+.kicker:before,.kicker:after{content:'';width:1.42em;height:.69em;transform:skewX(-28deg);background:repeating-linear-gradient(to right,currentColor 0 23%,transparent 23% 38%)}
+h1{display:flex;align-items:center;justify-content:space-between;line-height:0;margin:clamp(1.2rem,4.2vh,3.2rem) auto 0}
+h1 svg{fill:currentColor;display:block;height:auto}
+.first{width:43.41%}.last{width:52.62%}
+.sr{display:block;position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.timeline{height:1.15rem;position:relative;margin:clamp(1.6rem,5.7vh,4rem) 0 clamp(1.35rem,4vh,2.9rem)}
+.timeline:before{content:'';position:absolute;inset:0 0 auto;height:38%;background:repeating-linear-gradient(to right,#818894 0 1px,transparent 1px 5%) 0 0/100% 100% no-repeat,repeating-linear-gradient(to right,#626772 0 1px,transparent 1px 1%) 0 0/100% 48% no-repeat}
+.track{position:absolute;inset:58% 0 0;display:grid;gap:3px;grid-template-columns:22fr 13fr 30fr 14fr 21fr}
+.track i{background:#515761;border-radius:1px}.track i:nth-child(even){background:#858d98}
+.head{position:absolute;left:72.8%;top:-3px;bottom:-.34rem;width:2px;background:var(--red);box-shadow:0 0 12px #ff3b5030}
+.head:before{content:'';position:absolute;left:50%;transform:translateX(-50%);background:var(--red);width:.83rem;height:.76rem;clip-path:polygon(0 0,100% 0,100% 52%,50% 100%,0 52%)}
+.status{font-size:clamp(1.1rem,2vw,1.45rem);letter-spacing:.045em;line-height:1.35;color:#e6e7ea}
+@media(max-aspect-ratio: 4/5),(max-width:580px) and (orientation:portrait){
+ .titlecard{width:min(78vw,32rem)}
+ h1{flex-direction:column;gap:clamp(.6rem,2.8vw,1rem);margin-top:2rem}
+ .first,.last{width:100%}
+ .timeline{margin:2rem auto 1.85rem}
+}
+@media(max-height:410px) and (orientation:landscape){
+ .titlecard{width:min(69vw,105vh)}h1{margin-top:1rem}.timeline{margin:1.15rem auto .9rem}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="guides" aria-hidden="true"></div>
+<div class="titlecard">
+<p class="kicker">DEMO REEL</p>
+<h1><span class="sr">Michael Karabela</span>
+<svg class="first" aria-hidden="true" viewBox="0 0 316 72">
+<path d="M0 71V1H15L25 31L35 1H50V71H36V30L28 55H22L14 30V71Z"/>
+<path d="M59 1H74V71H59Z"/>
+<path d="M124 26H109V19Q109 13 103 13T97 19V53Q97 59 103 59T109 53V44H124V52Q124 72 103 72T82 52V20Q82 0 103 0T124 20Z"/>
+<path d="M132 1H147V28H159V1H174V71H159V42H147V71H132Z"/>
+<path fill-rule="evenodd" d="M180 71L194 1H214L228 71H212L210 58H198L196 71ZM200 45H208L204 18Z"/>
+<path d="M234 1H271V14H249V28H267V41H249V58H271V71H234Z"/>
+<path d="M279 1H294V58H316V71H279Z"/>
+</svg>
+<svg class="last" aria-hidden="true" viewBox="0 0 383 72">
+<defs><path id="a" fill-rule="evenodd" d="M0 71L14 1H34L48 71H32L30 58H18L16 71ZM20 45H28L24 18Z"/></defs>
+<path d="M0 1H15V29L29 1H45L28 32L46 71H29L18 46L15 52V71H0Z"/>
+<use href="#a" x="48"/>
+<path fill-rule="evenodd" d="M102 1H123Q144 1 144 21V24Q144 36 136 41L146 71H130L122 45H117V71H102ZM117 14V32H122Q129 32 129 24V21Q129 14 122 14Z"/>
+<use href="#a" x="149"/>
+<path fill-rule="evenodd" d="M203 1H224Q244 1 244 19V21Q244 31 237 35Q246 39 246 51V52Q246 71 225 71H203ZM218 14V29H223Q230 29 230 22V20Q230 14 223 14ZM218 41V58H224Q231 58 231 51V49Q231 41 224 41Z"/>
+<path d="M253 1H290V14H268V28H286V41H268V58H290V71H253Z"/>
+<path d="M298 1H313V58H333V71H298Z"/>
+<use href="#a" x="335"/>
+</svg>
+</h1>
+<div class="timeline" aria-hidden="true"><div class="track"><i></i><i></i><i></i><i></i><i></i></div><div class="head"></div></div>
+<p class="status">Coming soon</p>
+</div>
+</main>
+</body>
+</html>
+
